@@ -2,6 +2,8 @@
 
 这是非官方兼容性记录，不包含或分发雅思哥安装包及任何应用资源。
 
+主仓库：<https://github.com/meovv-w/ieltsbro-linux-wine-fix>
+
 备用 Gist：<https://gist.github.com/meovv-w/347e26c4a7a626233b11045f6740b8bf>
 
 ## 已验证环境
